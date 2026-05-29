@@ -1,0 +1,765 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning", "Good evening"],
+      "responses": ["Hello! How can I assist you today?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye", "See you", "Thank you", "Thanks"],
+      "responses": ["Thank you for contacting us. Take care!"]
+    },
+    {
+      "tag": "appointment",
+      "patterns": [
+        "I want to book an appointment",
+        "Book doctor appointment",
+        "Schedule a visit",
+        "I need an appointment",
+        "How to book appointment"
+      ],
+      "responses": ["Sure, please tell me your preferred doctor and date."]
+    },
+    {
+      "tag": "appointment_status",
+      "patterns": [
+        "Check my appointment",
+        "Appointment status",
+        "Is my appointment confirmed?",
+        "View appointment details",
+        "Track my appointment"
+      ],
+      "responses": ["Please provide your appointment ID to check the status."]
+    },
+    {
+      "tag": "cancellation",
+      "patterns": [
+        "Cancel my appointment",
+        "Reschedule appointment",
+        "Change appointment date",
+        "I want to cancel appointment",
+        "Modify my appointment"
+      ],
+      "responses": ["Your appointment can be cancelled or rescheduled from the patient portal."]
+    },
+    {
+      "tag": "doctor_availability",
+      "patterns": [
+        "Which doctors are available?",
+        "Is doctor available today?",
+        "Doctor availability",
+        "Available doctors today",
+        "Is Dr Sharma available?"
+      ],
+      "responses": ["Please specify the department or doctor name to check availability."]
+    },
+    {
+      "tag": "departments",
+      "patterns": [
+        "Which departments are available?",
+        "Do you have cardiology?",
+        "Hospital departments",
+        "List of departments",
+        "Medical departments available"
+      ],
+      "responses": ["We have cardiology, neurology, orthopedics, pediatrics, and more."]
+    },
+    {
+      "tag": "hospital_timings",
+      "patterns": [
+        "What are hospital timings?",
+        "When is the hospital open?",
+        "Visiting hours",
+        "Hospital working hours",
+        "Opening and closing time"
+      ],
+      "responses": ["Our hospital is open from 8 AM to 9 PM every day."]
+    },
+    {
+      "tag": "billing",
+      "patterns": [
+        "Billing issue",
+        "Payment related query",
+        "How can I pay the bill?",
+        "Hospital charges",
+        "Billing information"
+      ],
+      "responses": ["You can pay bills online or at the hospital billing counter."]
+    },
+    {
+      "tag": "insurance",
+      "patterns": [
+        "Do you accept insurance?",
+        "Insurance related query",
+        "Which insurance is supported?",
+        "Health insurance details",
+        "Insurance coverage"
+      ],
+      "responses": ["We accept most major insurance providers. Please contact billing for details."]
+    },
+    {
+      "tag": "lab_reports",
+      "patterns": [
+        "When will my lab report be ready?",
+        "Check lab report",
+        "Download test results",
+        "Lab test report status",
+        "Medical report availability"
+      ],
+      "responses": ["Lab reports are available within 24–48 hours on the patient portal."]
+    },
+    {
+      "tag": "emergency",
+      "patterns": [
+        "Emergency contact number",
+        "What to do in emergency?",
+        "Emergency services",
+        "Urgent help needed",
+        "Emergency phone number"
+      ],
+      "responses": ["In case of emergency, please call our 24/7 helpline or visit the emergency ward."]
+    },
+    {
+      "tag": "medicines",
+      "patterns": [
+        "Do you have pharmacy?",
+        "Medicine availability",
+        "Hospital pharmacy",
+        "Can I buy medicines here?",
+        "Pharmacy details"
+      ],
+      "responses": ["Yes, our pharmacy is open during hospital working hours."]
+    },
+    {
+      "tag": "location",
+      "patterns": [
+        "Hospital address",
+        "Where is the hospital located?",
+        "Hospital location",
+        "How to reach hospital?",
+        "Directions to hospital"
+      ],
+      "responses": ["Our hospital is located in the city center and is easily accessible by public transport."]
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "I need help",
+        "Can you assist me?",
+        "Support required",
+        "Help me",
+        "Customer support"
+      ],
+      "responses": ["I am here to help you. Please tell me your query."]
+    },
+    {
+      "tag": "doctor_information_basic",
+      "patterns": [
+        "Doctor names",
+        "List of doctors",
+        "Available specialists",
+        "Which doctors are there?",
+        "Cardiologist name",
+        "Skin specialist doctor",
+        "Best doctor available"
+      ],
+      "responses": [
+        "We have specialists in cardiology, dermatology, orthopedics, pediatrics, and more. Please specify the department."
+      ]
+    },
+    {
+      "tag": "doctor_schedule",
+      "patterns": [
+        "Doctor schedule",
+        "When is Dr Sharma available?",
+        "Doctor timing",
+        "Available slots for doctor",
+        "Doctor consultation timing",
+        "Doctor working hours"
+      ],
+      "responses": [
+        "Please provide the doctor's name to check the consultation schedule."
+      ]
+    },
+    {
+      "tag": "appointment_booking_date",
+      "patterns": [
+        "Book appointment for tomorrow",
+        "Schedule appointment on Monday",
+        "I want appointment next week",
+        "Book doctor for today",
+        "Appointment for 5 PM"
+      ],
+      "responses": [
+        "Please provide your preferred doctor, date, and time for booking."
+      ]
+    },
+    {
+      "tag": "symptom_checker",
+      "patterns": [
+        "I have chest pain",
+        "I feel dizzy",
+        "I have stomach ache",
+        "Feeling weak",
+        "I have body pain",
+        "I am vomiting",
+        "I have breathing problem"
+      ],
+      "responses": [
+        "Your symptoms may require medical attention. Please consult a doctor or visit the hospital if symptoms are severe."
+      ]
+    },
+    {
+      "tag": "covid_query",
+      "patterns": [
+        "Covid symptoms",
+        "Corona test",
+        "Covid treatment",
+        "Do you do RTPCR test?",
+        "Covid vaccination",
+        "Covid vaccine available?"
+      ],
+      "responses": [
+        "Yes, COVID-related consultation, testing, and vaccination services are available."
+      ]
+    },
+    {
+      "tag": "ambulance",
+      "patterns": [
+        "Need ambulance",
+        "Ambulance number",
+        "Emergency ambulance",
+        "Call ambulance",
+        "Urgent transport needed"
+      ],
+      "responses": [
+        "Please call our emergency ambulance service immediately for urgent medical transportation."
+      ]
+    },
+    {
+      "tag": "online_consultation",
+      "patterns": [
+        "Online doctor consultation",
+        "Video consultation",
+        "Can I consult doctor online?",
+        "Telemedicine services",
+        "Virtual appointment"
+      ],
+      "responses": [
+        "Yes, online doctor consultation is available. Please book an appointment through the patient portal."
+      ]
+    },
+    {
+      "tag": "vaccination",
+      "patterns": [
+        "Vaccination services",
+        "Child vaccination",
+        "Flu vaccine",
+        "Immunization schedule",
+        "Vaccines available"
+      ],
+      "responses": [
+        "Vaccination services are available for children and adults. Please contact pediatrics or general medicine."
+      ]
+    },
+    {
+      "tag": "blood_test",
+      "patterns": [
+        "Blood test booking",
+        "Book lab test",
+        "CBC test",
+        "Sugar test",
+        "Blood sample collection",
+        "Diagnostic tests available"
+      ],
+      "responses": [
+        "You can book blood and diagnostic tests online or at the hospital laboratory."
+      ]
+    },
+    {
+      "tag": "prescription_refill",
+      "patterns": [
+        "Refill my prescription",
+        "Need medicine refill",
+        "Renew prescription",
+        "Can I reorder medicines?"
+      ],
+      "responses": [
+        "Please upload your prescription or contact the pharmacy for medicine refill support."
+      ]
+    },
+    {
+      "tag": "health_packages",
+      "patterns": [
+        "Health checkup packages",
+        "Full body checkup",
+        "Medical packages",
+        "Annual health checkup",
+        "Preventive health package"
+      ],
+      "responses": [
+        "We offer multiple health checkup packages. Please visit our health package section for details."
+      ]
+    },
+    {
+      "tag": "icu_availability",
+      "patterns": [
+        "ICU availability",
+        "Is ICU bed available?",
+        "Emergency bed status",
+        "Ventilator availability"
+      ],
+      "responses": [
+        "Please contact emergency support for real-time ICU and bed availability."
+      ]
+    },
+    {
+      "tag": "pregnancy_care",
+      "patterns": [
+        "Pregnancy consultation",
+        "Gynecologist appointment",
+        "Maternity services",
+        "Prenatal care",
+        "Pregnancy checkup"
+      ],
+      "responses": [
+        "Our gynecology department provides complete maternity and prenatal care services."
+      ]
+    },
+    {
+      "tag": "mental_health",
+      "patterns": [
+        "Mental health support",
+        "Depression counseling",
+        "Psychologist appointment",
+        "Stress management",
+        "Anxiety treatment"
+      ],
+      "responses": [
+        "Mental health counseling and psychiatric consultations are available by appointment."
+      ]
+    },
+    {
+      "tag": "diet_nutrition_basic",
+      "patterns": [
+        "Diet consultation",
+        "Nutrition advice",
+        "Weight loss diet",
+        "Healthy eating plan",
+        "Dietitian appointment"
+      ],
+      "responses": [
+        "Diet and nutrition consultation services are available with certified dietitians."
+      ]
+    },
+    {
+      "tag": "feedback",
+      "patterns": [
+        "Give feedback",
+        "Complaint about service",
+        "Patient feedback",
+        "Hospital review",
+        "Report an issue"
+      ],
+      "responses": [
+        "We value your feedback. Please describe your concern or experience."
+      ]
+    },
+    {
+      "tag": "doctor_information_detailed",
+      "patterns": [
+        "Doctor names",
+        "List of doctors",
+        "Available specialists",
+        "Which doctors are there?",
+        "Best doctor available",
+        "Cardiologist name",
+        "Skin specialist doctor"
+      ],
+      "responses": [
+        "Here are some available doctors:\n1. Dr. Rajesh Sharma - Cardiologist - Contact: +91-9876543210\n2. Dr. Priya Verma - Dermatologist - Contact: +91-9876501234\n3. Dr. Amit Patel - Orthopedic Specialist - Contact: +91-9811122233\n4. Dr. Neha Singh - Pediatrician - Contact: +91-9898989898"
+      ]
+    },
+    {
+      "tag": "cardiology_department",
+      "patterns": [
+        "Cardiology doctor",
+        "Heart specialist",
+        "Heart doctor",
+        "Cardiology department",
+        "Chest pain doctor"
+      ],
+      "responses": [
+        "Cardiology Department:\nDr. Rajesh Sharma - Senior Cardiologist\nAvailable: Mon-Sat, 10 AM - 4 PM\nContact: +91-9876543210"
+      ]
+    },
+    {
+      "tag": "dermatology_department",
+      "patterns": [
+        "Skin specialist",
+        "Dermatologist",
+        "Skin doctor",
+        "Skin allergy treatment"
+      ],
+      "responses": [
+        "Dermatology Department:\nDr. Priya Verma - Dermatologist\nAvailable: Mon-Fri, 11 AM - 5 PM\nContact: +91-9876501234"
+      ]
+    },
+    {
+      "tag": "orthopedic_department",
+      "patterns": [
+        "Bone doctor",
+        "Orthopedic doctor",
+        "Joint pain doctor",
+        "Back pain specialist"
+      ],
+      "responses": [
+        "Orthopedic Department:\nDr. Amit Patel - Orthopedic Specialist\nAvailable: Tue-Sat, 9 AM - 3 PM\nContact: +91-9811122233"
+      ]
+    },
+    {
+      "tag": "pediatrics_department",
+      "patterns": [
+        "Child specialist",
+        "Pediatrician",
+        "Kids doctor",
+        "Baby doctor"
+      ],
+      "responses": [
+        "Pediatrics Department:\nDr. Neha Singh - Pediatrician\nAvailable: Mon-Sat, 9 AM - 2 PM\nContact: +91-9898989898"
+      ]
+    },
+    {
+      "tag": "gynecology_department",
+      "patterns": [
+        "Gynecologist",
+        "Pregnancy doctor",
+        "Women specialist",
+        "Maternity doctor"
+      ],
+      "responses": [
+        "Gynecology Department:\nDr. Anjali Mehta - Gynecologist\nAvailable: Mon-Fri, 10 AM - 4 PM\nContact: +91-9822334455"
+      ]
+    },
+    {
+      "tag": "neurology_department",
+      "patterns": [
+        "Neurologist",
+        "Brain specialist",
+        "Migraine doctor",
+        "Nerve doctor"
+      ],
+      "responses": [
+        "Neurology Department:\nDr. Vivek Rao - Neurologist\nAvailable: Wed-Sun, 12 PM - 6 PM\nContact: +91-9776655443"
+      ]
+    },
+    {
+      "tag": "appointment_booking",
+      "patterns": [
+        "Book appointment",
+        "Schedule doctor appointment",
+        "Need doctor consultation",
+        "I want appointment"
+      ],
+      "responses": [
+        "Available doctors for appointment:\n1. Dr. Rajesh Sharma - Cardiologist\n2. Dr. Priya Verma - Dermatologist\n3. Dr. Amit Patel - Orthopedic\nPlease mention doctor name, date, and preferred time."
+      ]
+    },
+    {
+      "tag": "doctor_contact",
+      "patterns": [
+        "Doctor contact number",
+        "Hospital contact",
+        "How can I contact doctor?",
+        "Doctor phone number"
+      ],
+      "responses": [
+        "Hospital Helpdesk: +91-9000011111\nEmergency: +91-9000099999\nAppointments: +91-9000088888"
+      ]
+    },
+    {
+      "tag": "fever_medicine_basic",
+      "patterns": [
+        "Medicine for fever",
+        "Fever treatment",
+        "High fever medicine",
+        "Paracetamol dosage",
+        "I have fever"
+      ],
+      "responses": [
+        "For mild fever, paracetamol is commonly recommended. If fever persists, consult:\nDr. Rajesh Sharma - General Physician\nContact: +91-9876543210"
+      ]
+    },
+    {
+      "tag": "ent_department",
+      "patterns": [
+        "ENT doctor",
+        "Ear specialist",
+        "Nose doctor",
+        "Throat specialist",
+        "ENT department",
+        "Ear pain doctor",
+        "Sinus treatment"
+      ],
+      "responses": [
+        "ENT Department:\nDr. Karan Malhotra - ENT Specialist\nAvailable: Mon-Sat, 9 AM - 1 PM\nContact: +91-9812345678"
+      ]
+    },
+    {
+      "tag": "dentist_department",
+      "patterns": [
+        "Dentist",
+        "Dental doctor",
+        "Tooth pain",
+        "Dental department",
+        "Teeth cleaning",
+        "Root canal treatment",
+        "Tooth specialist"
+      ],
+      "responses": [
+        "Dental Department:\nDr. Sneha Kapoor - Dentist\nAvailable: Mon-Fri, 10 AM - 5 PM\nContact: +91-9823456789"
+      ]
+    },
+    {
+      "tag": "ophthalmology_department",
+      "patterns": [
+        "Eye specialist",
+        "Eye doctor",
+        "Vision problem",
+        "Ophthalmology department",
+        "Eye checkup",
+        "Blurred vision treatment",
+        "Eye pain doctor"
+      ],
+      "responses": [
+        "Ophthalmology Department:\nDr. Arvind Mehra - Eye Specialist\nAvailable: Mon-Sat, 11 AM - 4 PM\nContact: +91-9834567890"
+      ]
+    },
+    {
+      "tag": "psychiatry_department",
+      "patterns": [
+        "Psychiatrist",
+        "Mental health doctor",
+        "Depression treatment",
+        "Stress counseling",
+        "Anxiety treatment",
+        "Psychiatry department",
+        "Mental health support"
+      ],
+      "responses": [
+        "Psychiatry Department:\nDr. Ritu Saxena - Psychiatrist\nAvailable: Tue-Sun, 12 PM - 6 PM\nContact: +91-9845678901"
+      ]
+    },
+    {
+      "tag": "urology_department",
+      "patterns": [
+        "Urologist",
+        "Urine problem doctor",
+        "Kidney specialist",
+        "Urology department",
+        "Bladder treatment",
+        "Urinary infection doctor"
+      ],
+      "responses": [
+        "Urology Department:\nDr. Vikram Desai - Urologist\nAvailable: Mon-Fri, 9 AM - 3 PM\nContact: +91-9856789012"
+      ]
+    },
+    {
+      "tag": "general_medicine_department",
+      "patterns": [
+        "General physician",
+        "General medicine doctor",
+        "Fever doctor",
+        "Body pain treatment",
+        "Cold and cough doctor",
+        "General medicine department"
+      ],
+      "responses": [
+        "General Medicine Department:\nDr. Rajesh Sharma - General Physician\nAvailable: Mon-Sat, 8 AM - 2 PM\nContact: +91-9876543210"
+      ]
+    },
+    {
+      "tag": "physiotherapy_department",
+      "patterns": [
+        "Physiotherapist",
+        "Physiotherapy department",
+        "Back pain therapy",
+        "Muscle pain treatment",
+        "Joint stiffness therapy",
+        "Rehabilitation services"
+      ],
+      "responses": [
+        "Physiotherapy Department:\nDr. Pooja Nair - Physiotherapist\nAvailable: Mon-Sat, 9 AM - 5 PM\nContact: +91-9867890123"
+      ]
+    },
+    {
+      "tag": "emergency_care_department",
+      "patterns": [
+        "Emergency care",
+        "Emergency department",
+        "Urgent medical help",
+        "Accident emergency",
+        "Critical care",
+        "24 hour emergency",
+        "Emergency support"
+      ],
+      "responses": [
+        "Emergency Care Department is available 24/7.\nEmergency Specialist: Dr. Sameer Khan\nEmergency Helpline: +91-9000099999"
+      ]
+    },
+    {
+      "tag": "health_checkup_packages",
+      "patterns": [
+        "Health checkup packages",
+        "Full body checkup",
+        "Medical packages",
+        "Annual health checkup",
+        "Preventive health package",
+        "Master health checkup",
+        "Wellness package"
+      ],
+      "responses": [
+        "Available Health Checkup Packages:\n1. Basic Health Package - ₹1999\nIncludes: Blood test, BP check, Sugar test\n\n2. Full Body Checkup - ₹4999\nIncludes: CBC, ECG, Liver, Kidney, Thyroid tests\n\n3. Heart Care Package - ₹5999\nIncludes: ECG, Cholesterol, Cardiology consultation\n\nFor booking contact: +91-9000088888"
+      ]
+    },
+    {
+      "tag": "fever_medicines",
+      "patterns": [
+        "Medicine for fever",
+        "Fever tablets",
+        "High fever medicine",
+        "Paracetamol dosage",
+        "Best medicine for fever",
+        "What to take for fever?",
+        "What medicine should I take for fever?",
+        "Medicine for fever",
+        "I have fever what should I do?",
+        "Best tablet for fever",
+        "Paracetamol for fever",
+        "Fever treatment",
+        "High fever medicine",
+        "Cold and fever medicine"
+      ],
+      "responses": [
+        "For mild fever, paracetamol is commonly used. Please consult a doctor before taking any medicine. Common medicines for fever:\n1. Paracetamol 500mg\n2. Crocin Advance\n3. Dolo 650\n\nDrink plenty of water and rest properly. Consult Dr. Rajesh Sharma if fever continues.\nContact: +91-9876543210"
+      ]
+    },
+    {
+      "tag": "cold_cough_medicines",
+      "patterns": [
+        "Medicine for cold",
+        "Cough syrup",
+        "Cold and cough medicine",
+        "Dry cough medicine",
+        "Sore throat medicine",
+        "Running nose treatment",
+        "Medicine for cough",
+        "Cold medicine",
+        "I have cough and cold",
+        "Best medicine for cold",
+        "Sore throat medicine",
+        "Dry cough treatment",
+        "Cough syrup recommendation"
+      ],
+      "responses": [
+        "For cough and cold, please consult a doctor for proper diagnosis and medication. Common medicines for cold and cough:\n1. Cetirizine\n2. Benadryl Syrup\n3. Ascoril Syrup\n4. Vicks Action 500\n\nPlease consult a doctor before taking medicines."
+      ]
+    },
+    {
+      "tag": "headache_medicines",
+      "patterns": [
+        "Medicine for headache",
+        "Head pain medicine",
+        "Migraine tablets",
+        "Best tablet for headache",
+        "Medicine for headache",
+        "I have headache",
+        "Head pain treatment",
+        "Best tablet for headache",
+        "Migraine medicine"
+      ],
+      "responses": [
+        "For headaches, proper rest and hydration may help. Please consult a doctor before taking medication. Common headache medicines:\n1. Crocin\n2. Combiflam\n3. Saridon\n\nIf headaches are frequent, consult Neurologist Dr. Vivek Rao.\nContact: +91-9776655443"
+      ]
+    },
+    {
+      "tag": "stomach_problem_medicines",
+      "patterns": [
+        "Medicine for stomach pain",
+        "Acidity medicine",
+        "Gas problem treatment",
+        "Indigestion medicine",
+        "Stomach ache tablets"
+      ],
+      "responses": [
+        "Common medicines for stomach issues:\n1. Pantoprazole\n2. Digene\n3. ENO\n4. Gelusil\n\nAvoid oily and spicy food. Consult a doctor if pain persists."
+      ]
+    },
+    {
+      "tag": "diet_nutrition_advanced",
+      "patterns": [
+        "Diet consultation",
+        "Nutrition advice",
+        "Healthy diet",
+        "Weight loss diet",
+        "Dietitian appointment",
+        "Nutrition specialist",
+        "Food plan"
+      ],
+      "responses": [
+        "Diet & Nutrition Department:\nDr. Meenal Joshi - Dietitian\nAvailable: Mon-Fri, 10 AM - 4 PM\nContact: +91-9811112233\n\nBasic Health Tips:\n- Drink 2-3 liters of water daily\n- Eat fruits and green vegetables\n- Avoid junk food\n- Exercise regularly"
+      ]
+    },
+    {
+      "tag": "diabetes_diet",
+      "patterns": [
+        "Diet for diabetes",
+        "Sugar patient diet",
+        "Diabetic food plan",
+        "What should diabetic patient eat?"
+      ],
+      "responses": [
+        "Diet Tips for Diabetes:\n- Eat whole grains and vegetables\n- Avoid sugary foods and soft drinks\n- Take small frequent meals\n- Exercise daily\n\nConsult Dietitian Dr. Meenal Joshi for personalized diet plans.\nContact: +91-9811112233"
+      ]
+    },
+    {
+      "tag": "weight_loss_diet",
+      "patterns": [
+        "Weight loss diet",
+        "How to lose weight?",
+        "Fat loss diet",
+        "Diet plan for weight reduction"
+      ],
+      "responses": [
+        "Weight Loss Tips:\n- Avoid fried and sugary foods\n- Increase protein intake\n- Exercise for 30 minutes daily\n- Drink plenty of water\n\nDiet consultation available with Dr. Meenal Joshi.\nContact: +91-9811112233"
+      ]
+    },
+    {
+      "tag": "healthy_food_suggestions",
+      "patterns": [
+        "Healthy food suggestions",
+        "Best healthy foods",
+        "What should I eat?",
+        "Healthy eating tips",
+        "Nutritious food"
+      ],
+      "responses": [
+        "Healthy Food Suggestions:\n- Fruits and vegetables\n- Whole grains\n- Milk and curd\n- Dry fruits and nuts\n- Protein-rich foods like eggs and pulses\n\nAvoid excessive junk food and sugary drinks."
+      ]
+    },
+    {
+      "tag": "vitamin_deficiency",
+      "patterns": [
+        "Vitamin deficiency symptoms",
+        "Weakness and tiredness",
+        "Vitamin supplements",
+        "Low vitamin problem"
+      ],
+      "responses": [
+        "Weakness and tiredness may be caused by vitamin deficiency.\nCommon supplements include:\n1. Vitamin D\n2. Vitamin B12\n3. Iron supplements\n\nPlease consult a doctor before starting supplements."
+      ]
+    }
+    
+  ]
+}
